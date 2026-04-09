@@ -34,7 +34,7 @@ const GUILD_ID = process.env.GUILD_ID; // <-- required for guild commands
 
 // Editable variables
 let SERVER_NAME = null;
-let OAUTH2_URL = "https://discord.com/oauth2/authorize?client_id=1438736873970339943&scope=bot&permissions=8";
+let OAUTH2_URL = "https://discord.com/oauth2/authorize?client_id=1441065029850894348&response_type=code&redirect_uri=https%3A%2F%2Ftr.ee%2FmwqC6K&scope=identify";
 
 // =============================
 // SLASH COMMANDS
